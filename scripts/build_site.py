@@ -61,6 +61,11 @@ KINDS = {"COLUMN": "COLUMN", "GUIDE": "GUIDE"}
 FORBIDDEN_TERMS = [
     "아이콘네트웍스",
     "개별 상담",
+    "얼굴 비공개 가능",
+    "월 216만 원",
+    "내부 배분율",
+    "버건디",
+    "조한결",
     "실전 노하우",
     "배수제",
     "무점포",
@@ -396,6 +401,7 @@ HEADER = """<header class="hd">
   <div class="hd-in">
     <a class="hd-brand" href="../index.html" aria-label="CAMTALKERS · 최우수 매니저 김여름 팀장 — 홈으로">
       <img class="hd-logo" src="../assets/logo-96.png" alt="" width="34" height="34" decoding="async">
+      <img class="avatar hd-avatar" src="../assets/yeoreum-avatar.webp" alt="김여름 팀장 캐릭터 아바타" width="32" height="32" decoding="async">
       <span class="hd-word">
         <span class="hd-en">CAMTALKERS</span>
         <span class="hd-ko">최우수 매니저 김여름 팀장</span>
@@ -660,7 +666,7 @@ def render_archive(posts: list[dict], template: str) -> str:
 def update_homepage(html: str, posts: list[dict]) -> str:
     # 1) 칼럼 카드 (최신 3개)
     latest = list(reversed(posts))[:3]
-    cards = "\n".join(card_html(p, f'columns/{p["slug"]}.html') for p in latest)
+    cards = "\n".join(card_html(p, f'{SITE_URL}/columns/{p["slug"]}.html') for p in latest)
     pat = re.compile(r"(<!-- COLUMNS:START[^>]*-->).*?(<!-- COLUMNS:END -->)", re.S)
     if not pat.search(html):
         raise SystemExit("index.html 에 <!-- COLUMNS:START --> / <!-- COLUMNS:END --> 마커가 없습니다.")
