@@ -3,8 +3,8 @@
 캠톡커즈 최우수 매니저 **김여름 팀장** 전용 독립 홈페이지 + 주 4회(월·수·금·일) 자동 칼럼 발행 사이트입니다.
 공식 사이트(`camtalkers.co.kr`)와 기존 저장소는 전혀 건드리지 않습니다.
 
-- 라이브: <https://jwilljcy-cloud.github.io/camtalkers-kim-yeoreum/>
-- 커스텀 도메인 전환 시: `https://yeoreum.camtalkers.co.kr/` (아래 "커스텀 도메인" 참고)
+- 라이브: <https://yeoreum.camtalkers.co.kr/> (커스텀 도메인 · CNAME → `jwilljcy-cloud.github.io`)
+- 이전 주소: <https://jwilljcy-cloud.github.io/camtalkers-kim-yeoreum/>
 
 ## 배포 방식 (중요)
 
@@ -107,7 +107,7 @@ CNAME                       (자동 생성) SITE_URL 이 github.io 가 아니면
 - 연락처: 카카오톡 **hi9750** · 전화 **010-6496-0644** · 가입 링크 **happy9750**
 - 문구: `시작부터 성공까지 함께합니다.` / 얼굴 사진 0장 / `※ 실제 수익은 활동 시간·성과·등급에 따라 다릅니다.`
 
-## 커스텀 도메인 전환 (`yeoreum.camtalkers.co.kr`)
+## 커스텀 도메인 (`yeoreum.camtalkers.co.kr`) — 전환 완료
 
 1. `scripts/build_site.py` 의 `SITE_URL` 한 줄을 바꾼다.
    ```python
@@ -122,4 +122,4 @@ CNAME                       (자동 생성) SITE_URL 이 github.io 가 아니면
 ## GitHub Pages 설정
 
 - Settings → Pages → **Source: Deploy from a branch** → Branch **`main`**, folder **`/ (root)`** → Save
-- 배포 확인: `curl -I https://jwilljcy-cloud.github.io/camtalkers-kim-yeoreum/`
+- 배포 확인: `curl -I https://yeoreum.camtalkers.co.kr/`

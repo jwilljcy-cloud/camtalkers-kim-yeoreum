@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://jwilljcy-cloud.github.io/camtalkers-kim-yeoreum/sitemap.xml
+Sitemap: https://yeoreum.camtalkers.co.kr/sitemap.xml

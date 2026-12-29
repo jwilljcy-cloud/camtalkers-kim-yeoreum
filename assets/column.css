@@ -102,15 +102,17 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 .hero-role{display:block;margin-top:7px;font-size:13px;font-weight:600;line-height:1.5;letter-spacing:-.02em;color:var(--muted)}
 
 /* 핵심 혜택 숫자 스트립 */
-.stats{display:grid;grid-template-columns:1fr 1fr;margin-top:16px;border-top:1px solid var(--ink);border-bottom:1px solid var(--hair)}
-.stat{display:flex;flex-direction:column-reverse;gap:4px;min-width:0;padding:11px 12px 12px 0;border-bottom:1px solid var(--hair)}
+.stats{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);margin-top:16px;border-top:1px solid var(--ink);border-bottom:1px solid var(--hair)}
+.stat{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:1fr auto;gap:4px;min-width:0;padding:11px 12px 12px 0;border-bottom:1px solid var(--hair)}
 .stat:nth-child(even){padding-left:14px;border-left:1px solid var(--hair)}
 .stat:nth-last-child(-n+2){border-bottom:0}
-.stat dt{font-size:10.5px;font-weight:600;line-height:1.4;letter-spacing:-.01em;color:var(--muted)}
-.stat dd{font-family:var(--serif);font-weight:500;font-size:20px;line-height:1.12;letter-spacing:-.025em;color:var(--ink);white-space:nowrap}
+.stat dt{grid-row:2;min-width:0;font-size:10.5px;font-weight:600;line-height:1.4;letter-spacing:-.01em;color:var(--muted)}
+.stat dd{grid-row:1;min-width:0;font-family:var(--serif);font-weight:500;font-size:20px;line-height:1.12;letter-spacing:-.025em;color:var(--ink);white-space:nowrap}
 .stat dd .unit{font-family:var(--sans);font-size:11.5px;font-weight:800;letter-spacing:-.03em;margin-left:1px}
 .stat dd.red{color:var(--red)}
-.stat:first-child dd{font-size:17.5px}
+.stat.fee dd{color:var(--red)}
+.stat.fee dt{color:var(--ink);font-weight:700}
+.stat.fee dt .hl{color:var(--red);font-weight:800;white-space:nowrap}
 
 .hero-cta{display:grid;gap:8px;margin-top:16px}
 
@@ -246,6 +248,17 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 .pay-notes{display:grid;gap:5px;margin-top:12px}
 .pay-notes li{display:grid;grid-template-columns:14px minmax(0,1fr);gap:6px;align-items:start;font-size:13px;font-weight:600;line-height:1.62;letter-spacing:-.01em;color:var(--soft)}
 .pay-notes li::before{content:"";width:5px;height:5px;margin-top:8px;background:var(--red)}
+.pay-notes li.is-key{color:var(--ink);font-weight:800}
+
+/* 수수료 0원 강조 박스 */
+.fee-zero{position:relative;margin-top:10px;padding:22px 18px 21px;background:var(--white);border:2px solid var(--red)}
+.fee-zero-k{display:flex;align-items:center;gap:6px;font-size:10.5px;font-weight:800;letter-spacing:.05em;line-height:1;color:var(--red)}
+.fee-zero-k .dot{width:6px;height:6px;border-radius:50%;background:var(--red);flex:none}
+.fee-zero-h{margin-top:12px;font-size:25px;font-weight:900;line-height:1.22;letter-spacing:-.045em;color:var(--ink);text-wrap:balance}
+.fee-zero-h strong{color:var(--red)}
+.fee-zero-sub{margin-top:5px;font-size:14.5px;font-weight:800;line-height:1.5;letter-spacing:-.025em;color:var(--ink)}
+.fee-zero-body{margin-top:13px;padding-top:13px;border-top:1px solid var(--hair);font-size:14px;font-weight:500;line-height:1.72;letter-spacing:-.015em;color:var(--soft)}
+.fee-zero-body strong{font-weight:800;color:var(--ink)}
 .tax-list{margin-top:12px;border-top:1px solid var(--hair)}
 .tax-row{padding:11px 0;border-bottom:1px solid var(--hair)}
 .tax-row dt{font-size:14px;font-weight:800;letter-spacing:-.025em;line-height:1.45}
@@ -336,7 +349,6 @@ a.col-card:focus-visible{outline:2px solid var(--red);outline-offset:4px}
   .hero-quote{font-size:27px}
   .hero-name{font-size:28px}
   .stat dd{font-size:18px}
-  .stat:first-child dd{font-size:15.5px}
   .hd-ko{font-size:10px}
   .qa-t{font-size:14px}
   .rate-num{font-size:40px}
@@ -366,14 +378,14 @@ a.col-card:focus-visible{outline:2px solid var(--red);outline-offset:4px}
   .hero-role{margin-top:8px;font-size:14px}
   .hero-cta{grid-template-columns:1fr 1fr;gap:10px;margin-top:22px}
   .hero-cta .btn{min-height:58px;font-size:16px}
-  .stats{grid-template-columns:repeat(4,1fr);margin-top:26px}
-  .stat{padding:18px 22px 20px 22px;border-bottom:0;border-left:1px solid var(--hair)}
-  .stat:nth-child(even){padding-left:22px}
+  .stats{grid-template-columns:minmax(0,1.25fr) minmax(0,1.05fr) minmax(0,.88fr) minmax(0,.82fr);margin-top:26px}
+  .stat{padding:18px 12px 20px 12px;border-bottom:0;border-left:1px solid var(--hair)}
+  .stat:nth-child(even){padding-left:12px}
   .stat:first-child{padding-left:0;border-left:0}
   .stat:nth-last-child(-n+2){border-bottom:0}
   .stat dt{font-size:11px}
-  .stat dd{font-size:25px}
-  .stat:first-child dd{font-size:21px}
+  .stat dd{font-size:clamp(18px,2.05vw,25px)}
+  .stat:first-child dd{font-size:clamp(20px,2.4vw,25px)}
   .stat dd .unit{font-size:13px}
 
   .sec{padding:92px 0;scroll-margin-top:70px}
@@ -436,6 +448,10 @@ a.col-card:focus-visible{outline:2px solid var(--red);outline-offset:4px}
   .pay-card{padding:24px 22px 22px}
   .pay-card h3{font-size:20px}
   .pay-step .t{font-size:24px}
+  .fee-zero{margin-top:14px;padding:28px 30px 26px}
+  .fee-zero-h{font-size:31px}
+  .fee-zero-sub{font-size:15.5px}
+  .fee-zero-body{font-size:15px}
 
   .qa{gap:8px}
   .qa-q{min-height:62px;padding:14px 18px;grid-template-columns:30px minmax(0,1fr) 20px}

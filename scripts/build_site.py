@@ -31,7 +31,7 @@ from urllib.parse import urlparse
 #    전환: "https://yeoreum.camtalkers.co.kr"
 #  (끝에 / 는 넣지 않습니다. github.io 가 아니면 CNAME 파일이 자동 생성됩니다.)
 # ────────────────────────────────────────────────────────────────────────────
-SITE_URL = "https://jwilljcy-cloud.github.io/camtalkers-kim-yeoreum"
+SITE_URL = "https://yeoreum.camtalkers.co.kr"
 # ────────────────────────────────────────────────────────────────────────────
 
 SITE_URL = SITE_URL.rstrip("/")
@@ -675,10 +675,13 @@ def update_homepage(html: str, posts: list[dict]) -> str:
 
     # 3) og:url · og:image
     html = re.sub(r'<meta property="og:url" content="[^"]*">', f'<meta property="og:url" content="{SITE_URL}/">', html, count=1)
-    if 'property="og:image"' not in html:
+    og_image_tag = f'<meta property="og:image" content="{url_for("assets/logo.png")}">'
+    if 'property="og:image"' in html:
+        html = re.sub(r'<meta property="og:image" content="[^"]*">', og_image_tag, html, count=1)
+    else:
         html = re.sub(
             r'(<meta property="og:url" content="[^"]*">)',
-            r'\1\n<meta property="og:image" content="' + url_for("assets/logo.png") + '">',
+            lambda m: m.group(1) + "\n" + og_image_tag,
             html,
             count=1,
         )
