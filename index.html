@@ -556,6 +556,20 @@ a.col-card:focus-visible{outline:2px solid var(--red);outline-offset:4px}
 .dock-kakao.is-done{background:var(--red)}
 .dock-note{grid-column:1 / -1;text-align:center;font-size:12.5px;font-weight:700;line-height:1.35;letter-spacing:-.02em;color:var(--soft)}
 
+/* ---------- 03 실제 활동 캠톡커 후기 (가로 스와이프 카드) ---------- */
+.rv{overflow:hidden}
+.rv-h{font-size:24px;font-weight:800;line-height:1.3;letter-spacing:-.04em;color:var(--ink);text-wrap:balance}
+.rv-sub{margin-left:5px;font-size:13px;font-weight:600;letter-spacing:-.01em;color:var(--muted)}
+.rv-sc{display:flex;gap:12px;margin:16px calc(var(--pad) * -1) 0;padding:2px var(--pad) 14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 var(--pad);-webkit-overflow-scrolling:touch;scrollbar-width:none;overscroll-behavior-x:contain}
+.rv-sc::-webkit-scrollbar{display:none}
+.rv-card{flex:0 0 auto;display:flex;flex-direction:column;width:min(80vw,300px);padding:16px 16px 17px;background:var(--gray);border:1px solid var(--hair);scroll-snap-align:start}
+.rv-meta{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.rv-name{font-size:16px;font-weight:800;line-height:1.2;letter-spacing:-.03em;color:var(--ink)}
+.rv-age{font-family:var(--serif);font-size:14px;font-weight:500;line-height:1.2;letter-spacing:.01em;color:var(--red)}
+.rv-tag{margin-left:auto;padding:3px 7px;background:var(--white);border:1px solid var(--hair2);font-size:12.5px;font-weight:800;line-height:1.1;letter-spacing:-.01em;color:var(--muted);white-space:nowrap}
+.rv-text{margin-top:11px;font-size:14.5px;font-weight:500;line-height:1.72;letter-spacing:-.015em;color:var(--soft)}
+.rv-text::before{content:"";display:block;width:18px;height:2px;background:var(--red);margin-bottom:10px}
+
 /* ---------- 언론 보도 마퀴 티커 (푸터 바로 위) ---------- */
 .press{position:relative;background:var(--gray);border-top:1px solid var(--hair2);border-bottom:1px solid var(--hair2);padding:22px 0 20px;overflow:hidden}
 .press-head{max-width:var(--wrap);margin:0 auto 12px;padding:0 var(--pad);display:flex;align-items:baseline;gap:7px 12px;flex-wrap:wrap}
@@ -744,6 +758,11 @@ a.col-card:focus-visible{outline:2px solid var(--red);outline-offset:4px}
   .ft p{font-size:12.5px}
   .press{padding:26px 0 24px}
   .trust-sec{padding:12px 16px;font-size:14.5px}
+  .rv-h{font-size:33px;line-height:1.26}
+  .rv-sub{font-size:14.5px}
+  .rv-card{width:340px;padding:20px 20px 21px}
+  .rv-name{font-size:17px}
+  .rv-text{font-size:15px}
   .chat-prev{padding:22px 24px 20px}
   .chat-q,.chat-a{font-size:15px}
   .cta-safety{font-size:15px}
@@ -1060,12 +1079,56 @@ a.col-card:focus-visible{outline:2px solid var(--red);outline-offset:4px}
 </section>
 
 <!-- ============================================================
-     03 · 3단계 시작하기 + 등록 양식
+     03 · 실제 활동 캠톡커 후기 — 가로 스와이프 카드 (8건)
+     ============================================================ -->
+<section class="sec white rv" id="reviews" aria-labelledby="reviews-title">
+  <div class="sec-in">
+    <div class="ch-meta" aria-hidden="true"><span class="ch-no">03</span><span class="ch-line"></span><span class="ch-en">Real Reviews</span></div>
+    <h2 class="rv-h" id="reviews-title">실제 활동 캠톡커 후기<span class="rv-sub">· 개인정보 보호를 위해 활동명·나이만 표기</span></h2>
+    <ul class="rv-sc" tabindex="0" role="region" aria-label="실제 활동 캠톡커 후기 8건 — 좌우로 스와이프">
+      <li class="rv-card">
+        <p class="rv-meta"><span class="rv-name">달빛소녀</span><span class="rv-age">23세</span><span class="rv-tag">대학생</span></p>
+        <p class="rv-text">대학생이라 생활비와 용돈이 늘 부족했는데, 공강 시간이나 저녁 시간을 활용할 수 있어서 좋아요. 학업에 지장 없이 제 스케줄에 맞춰 활동할 수 있다는 게 가장 큰 장점이에요.</p>
+      </li>
+      <li class="rv-card">
+        <p class="rv-meta"><span class="rv-name">유리별</span><span class="rv-age">28세</span><span class="rv-tag">직장인</span></p>
+        <p class="rv-text">직장 월급만으로는 저축하기가 쉽지 않아 부업을 알아보다 시작했어요. 퇴근 후 원하는 시간에 활동하면서 추가 수입을 만들 수 있어서 만족스러워요.</p>
+      </li>
+      <li class="rv-card">
+        <p class="rv-meta"><span class="rv-name">소이</span><span class="rv-age">32세</span><span class="rv-tag">육아맘</span></p>
+        <p class="rv-text">육아 때문에 밖에서 일하기 어려웠는데, 집에서도 활동할 수 있다는 점이 좋았어요. 제 이름으로 수입을 만들 수 있다는 것만으로도 자신감이 생겼어요.</p>
+      </li>
+      <li class="rv-card">
+        <p class="rv-meta"><span class="rv-name">로즈마리</span><span class="rv-age">37세</span><span class="rv-tag">30대</span></p>
+        <p class="rv-text">나이 때문에 처음에는 저도 할 수 있을지 많이 고민했어요. 막상 시작하고 보니 나이보다 저만의 개성과 매력이 중요하다는 걸 느꼈어요.</p>
+      </li>
+      <li class="rv-card">
+        <p class="rv-meta"><span class="rv-name">샤인유</span><span class="rv-age">27세</span><span class="rv-tag">모델</span></p>
+        <p class="rv-text">처음에는 추가 수입을 목적으로 시작했는데, 전문적인 매니지먼트와 프로필 촬영 지원까지 받을 수 있다는 점이 인상적이었어요. 앞으로 모델 활동에도 도전해 보고 싶어요.</p>
+      </li>
+      <li class="rv-card">
+        <p class="rv-meta"><span class="rv-name">러블리윤</span><span class="rv-age">25세</span><span class="rv-tag">초보</span></p>
+        <p class="rv-text">처음에는 어떻게 활동해야 할지 막막했는데, 매니저님이 하나하나 친절하게 알려주셨어요. 궁금한 점이 생길 때마다 도움을 받을 수 있어서 든든해요.</p>
+      </li>
+      <li class="rv-card">
+        <p class="rv-meta"><span class="rv-name">하늘빛</span><span class="rv-age">29세</span><span class="rv-tag">당일정산</span></p>
+        <p class="rv-text">무엇보다 당일 정산이라는 점이 마음에 들어요. 원하는 시간에 활동하고 그날의 수익을 바로 정산받을 수 있으니 활동하는 재미도 있고 동기부여도 돼요.</p>
+      </li>
+      <li class="rv-card">
+        <p class="rv-meta"><span class="rv-name">제이린</span><span class="rv-age">24세</span><span class="rv-tag">초기비용</span></p>
+        <p class="rv-text">여러 부업을 알아봤지만 초기 비용이나 복잡한 과정 때문에 망설였어요. 캠톡커즈는 별도의 가입비나 교육비 없이 스마트폰으로 시작할 수 있어서 좋았어요.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================================================
+     04 · 3단계 시작하기 + 등록 양식
      ============================================================ -->
 <section class="sec white" id="start" aria-labelledby="start-title">
   <div class="sec-in two">
     <div class="sec-aside">
-      <div class="ch-meta" aria-hidden="true"><span class="ch-no">03</span><span class="ch-line"></span><span class="ch-en">How to Start</span></div>
+      <div class="ch-meta" aria-hidden="true"><span class="ch-no">04</span><span class="ch-line"></span><span class="ch-en">How to Start</span></div>
       <h2 class="sec-h" id="start-title">3단계 시작하기</h2>
       <p class="sec-lede">전용 가입 링크로 가입하고, 등록 양식을 보내면 김여름 팀장이 직접 확인합니다. 복잡한 절차 없이 3단계면 충분합니다.</p>
     </div>
@@ -1144,12 +1207,12 @@ UID: #으로 시작하는 회원 번호</pre>
 </section>
 
 <!-- ============================================================
-     04 · 정산 · 세금
+     05 · 정산 · 세금
      ============================================================ -->
 <section class="sec gray" id="payout" aria-labelledby="payout-title">
   <div class="sec-in two">
     <div class="sec-aside">
-      <div class="ch-meta" aria-hidden="true"><span class="ch-no">04</span><span class="ch-line"></span><span class="ch-en">Payout &amp; Tax</span></div>
+      <div class="ch-meta" aria-hidden="true"><span class="ch-no">05</span><span class="ch-line"></span><span class="ch-en">Payout &amp; Tax</span></div>
       <h2 class="sec-h" id="payout-title">정산과 세금,<br>투명하게 정리합니다</h2>
       <p class="sec-lede">모든 수익은 당일 지급(평일 기준). 어렵게 느껴지는 세금도 캠톡커즈가 함께 정리해 드립니다.</p>
     </div>
@@ -1198,12 +1261,12 @@ UID: #으로 시작하는 회원 번호</pre>
 </section>
 
 <!-- ============================================================
-     05 · Q&A 아코디언 (8개)
+     06 · Q&A 아코디언 (8개)
      ============================================================ -->
 <section class="sec white" id="faq" aria-labelledby="faq-title">
   <div class="sec-in two">
     <div class="sec-aside">
-      <div class="ch-meta" aria-hidden="true"><span class="ch-no">05</span><span class="ch-line"></span><span class="ch-en">Q&amp;A</span></div>
+      <div class="ch-meta" aria-hidden="true"><span class="ch-no">06</span><span class="ch-line"></span><span class="ch-en">Q&amp;A</span></div>
       <h2 class="sec-h" id="faq-title">자주 묻는 질문 8가지</h2>
       <p class="sec-lede">영상채팅 알바·채팅 알바를 처음 알아보며 가장 많이 나오는 질문을 모았습니다. 더 궁금한 점은 카카오톡 <strong>hi9750</strong>으로 편하게 물어보세요.</p>
     </div>
@@ -1287,7 +1350,7 @@ UID: #으로 시작하는 회원 번호</pre>
   <div class="sec-in">
     <div class="col-head">
       <div>
-        <div class="ch-meta" aria-hidden="true"><span class="ch-no">06</span><span class="ch-line"></span><span class="ch-en">Column &amp; Guide</span></div>
+        <div class="ch-meta" aria-hidden="true"><span class="ch-no">07</span><span class="ch-line"></span><span class="ch-en">Column &amp; Guide</span></div>
         <h2 class="sec-h" id="column-title">김여름 팀장의<br>칼럼 &amp; 활동 가이드</h2>
       </div>
       <p class="sec-lede">상담 전에 미리 읽어 두면 좋은 이야기들. 새 칼럼과 활동 가이드는 이곳에 차례로 올라갑니다.</p>

@@ -391,6 +391,20 @@ a.col-card:focus-visible{outline:2px solid var(--red);outline-offset:4px}
 .dock-kakao.is-done{background:var(--red)}
 .dock-note{grid-column:1 / -1;text-align:center;font-size:12.5px;font-weight:700;line-height:1.35;letter-spacing:-.02em;color:var(--soft)}
 
+/* ---------- 03 실제 활동 캠톡커 후기 (가로 스와이프 카드) ---------- */
+.rv{overflow:hidden}
+.rv-h{font-size:24px;font-weight:800;line-height:1.3;letter-spacing:-.04em;color:var(--ink);text-wrap:balance}
+.rv-sub{margin-left:5px;font-size:13px;font-weight:600;letter-spacing:-.01em;color:var(--muted)}
+.rv-sc{display:flex;gap:12px;margin:16px calc(var(--pad) * -1) 0;padding:2px var(--pad) 14px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding:0 var(--pad);-webkit-overflow-scrolling:touch;scrollbar-width:none;overscroll-behavior-x:contain}
+.rv-sc::-webkit-scrollbar{display:none}
+.rv-card{flex:0 0 auto;display:flex;flex-direction:column;width:min(80vw,300px);padding:16px 16px 17px;background:var(--gray);border:1px solid var(--hair);scroll-snap-align:start}
+.rv-meta{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.rv-name{font-size:16px;font-weight:800;line-height:1.2;letter-spacing:-.03em;color:var(--ink)}
+.rv-age{font-family:var(--serif);font-size:14px;font-weight:500;line-height:1.2;letter-spacing:.01em;color:var(--red)}
+.rv-tag{margin-left:auto;padding:3px 7px;background:var(--white);border:1px solid var(--hair2);font-size:12.5px;font-weight:800;line-height:1.1;letter-spacing:-.01em;color:var(--muted);white-space:nowrap}
+.rv-text{margin-top:11px;font-size:14.5px;font-weight:500;line-height:1.72;letter-spacing:-.015em;color:var(--soft)}
+.rv-text::before{content:"";display:block;width:18px;height:2px;background:var(--red);margin-bottom:10px}
+
 /* ---------- 언론 보도 마퀴 티커 (푸터 바로 위) ---------- */
 .press{position:relative;background:var(--gray);border-top:1px solid var(--hair2);border-bottom:1px solid var(--hair2);padding:22px 0 20px;overflow:hidden}
 .press-head{max-width:var(--wrap);margin:0 auto 12px;padding:0 var(--pad);display:flex;align-items:baseline;gap:7px 12px;flex-wrap:wrap}
@@ -579,6 +593,11 @@ a.col-card:focus-visible{outline:2px solid var(--red);outline-offset:4px}
   .ft p{font-size:12.5px}
   .press{padding:26px 0 24px}
   .trust-sec{padding:12px 16px;font-size:14.5px}
+  .rv-h{font-size:33px;line-height:1.26}
+  .rv-sub{font-size:14.5px}
+  .rv-card{width:340px;padding:20px 20px 21px}
+  .rv-name{font-size:17px}
+  .rv-text{font-size:15px}
   .chat-prev{padding:22px 24px 20px}
   .chat-q,.chat-a{font-size:15px}
   .cta-safety{font-size:15px}
