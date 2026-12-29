@@ -196,6 +196,23 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--red);outline-offset
 .tstat dd.txt{font-family:var(--sans);font-weight:800;font-size:17.5px;letter-spacing:-.045em;line-height:1.2}
 .tstat dd .unit{font-family:var(--sans);font-size:12.5px;font-weight:800;letter-spacing:-.03em;margin-left:2px}
 
+/* ---------- 에이전시 박스 · 해외 진출 배지 ---------- */
+.tflags{display:grid;gap:6px;margin-top:13px}
+.tflag{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;padding:10px 12px;background:var(--red);color:#fff;font-size:14px;font-weight:800;line-height:1.45;letter-spacing:-.02em}
+.tflag-k{flex:none;font-family:var(--serif);font-style:italic;font-weight:500;font-size:12.5px;line-height:1.2;letter-spacing:.12em;color:#fff;opacity:.82}
+.tflag-v{min-width:0}
+.tflag-v strong{font-weight:800}
+.tflag-e{font-weight:600;opacity:.94}
+.tflag--next{background:var(--white);border:1px solid var(--red);color:var(--red)}
+.tflag--next .tflag-k{color:var(--red);opacity:.8}
+
+/* ---------- 캠톡커즈 공식 6대 전속 혜택 ---------- */
+.bene-grid{display:grid;grid-template-columns:1fr 1fr;gap:1px;margin:16px 0 0;padding:0;list-style:none;background:var(--hair);border:1px solid var(--hair)}
+.bene-card{min-width:0;background:var(--white);padding:16px 13px 17px}
+.bene-no{display:block;font-family:var(--serif);font-style:italic;font-size:15px;line-height:1;letter-spacing:.01em;color:var(--red)}
+.bene-card h3{margin-top:9px;font-size:16.5px;font-weight:800;line-height:1.3;letter-spacing:-.04em;color:var(--ink);text-wrap:balance}
+.bene-card p{margin-top:6px;font-size:14px;font-weight:500;line-height:1.6;letter-spacing:-.015em;color:var(--soft)}
+
 .facts{margin-top:26px;border-top:1px solid var(--ink)}
 .facts-h{display:flex;align-items:baseline;justify-content:space-between;gap:10px;padding:10px 0 9px;border-bottom:1px solid var(--hair)}
 .facts-h h3{font-size:14.5px;font-weight:800;letter-spacing:-.03em}
@@ -446,6 +463,7 @@ a.col-card:focus-visible{outline:2px solid var(--red);outline-offset:4px}
   .qa-t{font-size:14px}
   .rate-num{font-size:40px}
   .tbox-h{font-size:18px}
+  .bene-grid{grid-template-columns:1fr}
   .press-card{width:246px}
 }
 
@@ -543,6 +561,12 @@ a.col-card:focus-visible{outline:2px solid var(--red);outline-offset:4px}
   .inc-fig .v{font-size:30px}
   .inc-fig .v small{font-size:13px}
   .inc-card .inc-meta{font-size:12.5px}
+
+  .tflag{padding:11px 14px;font-size:14.5px}
+  .bene-grid{grid-template-columns:repeat(3,1fr);margin-top:22px}
+  .bene-card{padding:22px 24px 24px}
+  .bene-card h3{margin-top:11px;font-size:19px}
+  .bene-card p{font-size:14.5px}
 
   .steps{gap:12px}
   .step{padding:22px 22px 20px}
